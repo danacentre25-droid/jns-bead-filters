@@ -1,0 +1,9 @@
+{
+  "name": "jns-bead-filters",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Nightly filter index builder for JNSBeads BigCommerce store",
+  "scripts": {
+    "build": "node build-index.mjs"
+  }
+}
